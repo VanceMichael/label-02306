@@ -1,0 +1,36 @@
+# Qt build artifacts
+build/
+*.o
+*.obj
+*.moc
+*.pro.user
+*.pro.user.*
+*.qm
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+Makefile
+Makefile.*
+
+# Qt installation logs
+aqtinstall.log
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Binary
+modbus-parser
+*.exe
+*.app
